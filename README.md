@@ -19,11 +19,11 @@ Foi desenvolvido para apresentar o meu CV de forma limpa, elegante e interativa.
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Next.js (App Router)**
-- **React**
-- **Tailwind CSS v4**
-- **Framer Motion**
-- **Formspree**
+- **Next.js (React)** – Framework baseado em React, responsável pela estrutura da aplicação, routing e otimizações.
+- **TypeScript** – Linguagem principal utilizada no projeto, garantindo tipagem e maior segurança no código.
+- **Tailwind CSS v4** – Framework CSS utilitário usado para todo o design e layout do site.
+- **Framer Motion** – Biblioteca utilizada para animações e transições suaves entre elementos e secções.
+- **Formspree** – Serviço externo usado para gerir o envio de mensagens do formulário de contacto sem backend próprio.
 
 ---
 
