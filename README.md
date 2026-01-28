@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Website Portfólio Pessoal
 
-## Getting Started
+Website portfólio, construído com **Next.js**, **Tailwind CSS** e **Framer Motion**.  
+Foi desenvolvido para apresentar o meu CV de forma limpa, elegante e interativa.
 
-First, run the development server:
+---
 
-```bash
+## ✨ Funcionalidades
+
+- Layout de página única (estilo CV)
+- Design escuro e premium
+- Fundo animado subtil
+- Animações suaves entre secções
+- Totalmente responsivo (mobile e desktop)
+- Alternância de idioma (PT / EN)
+- Formulário de contacto (Formspree)
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Next.js (App Router)**
+- **React**
+- **Tailwind CSS v4**
+- **Framer Motion**
+- **Formspree**
+
+---
+
+## 📂 Estrutura do Projeto
+
+src/  
+ ├─ app/  
+ │   ├─ page.tsx  
+ │   └─ globals.css  
+ └─ data/  
+     └─ cv.ts  
+
+---
+
+## 🚀 Como Executar Localmente
+
+### Instalar dependências
+npm install
+
+### Iniciar servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrir no navegador:
+http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## 📬 Formulário de Contacto
 
-To learn more about Next.js, take a look at the following resources:
+O formulário é gerido através de **Formspree**:
+- Não é necessário backend próprio
+- Proteção contra spam
+- Fácil integração
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## 📄Autor
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Rafael Moreira
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
